@@ -1,0 +1,18 @@
+{
+  "params": 160896,
+  "seed": 20261213,
+  "batch": 48,
+  "device": "CPU",
+  "layers": 2,
+  "heads": 4,
+  "width": 64,
+  "context": 20,
+  "optimizer": "Adam",
+  "initial_hash": "975fe3723c5d479eb4ac4a98f46a27199fa97df2ab6a3626feb44ca2fb317bd5",
+  "numpy": "2.5.5",
+  "threads": "2",
+  "steps": 3600,
+  "loss": 1.0330697882175446,
+  "seconds": 92.88025609997567,
+  "weight_hash": "012e3076e12dfca6ee671701bc8f5d906efa72074942baf2435a77916bf0f161"
+}
