@@ -1,0 +1,119 @@
+{
+  "protocol": "fixed matched prompts, 5 topics x 5 styles x 4 control endpoints, 6 sentences, temperature 0.85",
+  "requests_per_model": 200,
+  "topics": {
+    "zh": [
+      "量子奶茶",
+      "红绿灯的退休金",
+      "海底邮局",
+      "无重力菜市场",
+      "失眠的长颈鹿"
+    ],
+    "en": [
+      "a quantum milkshake",
+      "the underwater post office",
+      "the glass parliament",
+      "a migratory armchair",
+      "the invisible farmers' market"
+    ]
+  },
+  "styles": [
+    "学术",
+    "哲学",
+    "经济",
+    "科学",
+    "纯荒诞"
+  ],
+  "endpoints_absurd_conflict": [
+    [
+      0,
+      0
+    ],
+    [
+      100,
+      0
+    ],
+    [
+      0,
+      100
+    ],
+    [
+      100,
+      100
+    ]
+  ],
+  "models_included": [
+    "generation-1",
+    "generation-2"
+  ],
+  "metrics": {
+    "generation-1": {
+      "zh": {
+        "articles": 100,
+        "sentences": 600,
+        "topic_occurrences_per_sentence": 1.0,
+        "sentences_with_topic_rate": 1.0,
+        "paragraph_openers_with_topic_rate": 1.0,
+        "punctuation_boundary_pass_rate": 1.0,
+        "within_article_exact_sentence_repeat_rate": 0.0,
+        "across_corpus_exact_sentence_repeat_rate": 0.0033,
+        "within_article_repeated_2gram_rate": 0.229,
+        "within_article_repeated_3gram_rate": 0.1708,
+        "training_sentence_exact_hit_rate": 0.185,
+        "training_sentence_types": 29398,
+        "mean_reported_inference_seconds_per_article": 0.03162,
+        "mean_sentences_per_article": 6.0
+      },
+      "en": {
+        "articles": 100,
+        "sentences": 600,
+        "topic_occurrences_per_sentence": 1.0,
+        "sentences_with_topic_rate": 1.0,
+        "paragraph_openers_with_topic_rate": 1.0,
+        "punctuation_boundary_pass_rate": 1.0,
+        "within_article_exact_sentence_repeat_rate": 0.0,
+        "across_corpus_exact_sentence_repeat_rate": 0.005,
+        "within_article_repeated_2gram_rate": 0.227,
+        "within_article_repeated_3gram_rate": 0.1303,
+        "training_sentence_exact_hit_rate": 0.1933,
+        "training_sentence_types": 30110,
+        "mean_reported_inference_seconds_per_article": 0.03256,
+        "mean_sentences_per_article": 6.0
+      }
+    },
+    "generation-2": {
+      "zh": {
+        "articles": 100,
+        "sentences": 600,
+        "topic_occurrences_per_sentence": 0.385,
+        "sentences_with_topic_rate": 0.385,
+        "paragraph_openers_with_topic_rate": 1.0,
+        "punctuation_boundary_pass_rate": 1.0,
+        "within_article_exact_sentence_repeat_rate": 0.0,
+        "across_corpus_exact_sentence_repeat_rate": 0.0,
+        "within_article_repeated_2gram_rate": 0.1614,
+        "within_article_repeated_3gram_rate": 0.1036,
+        "training_sentence_exact_hit_rate": 0.1317,
+        "training_sentence_types": 79916,
+        "mean_reported_inference_seconds_per_article": 0.07815,
+        "mean_sentences_per_article": 6.0
+      },
+      "en": {
+        "articles": 100,
+        "sentences": 600,
+        "topic_occurrences_per_sentence": 0.3867,
+        "sentences_with_topic_rate": 0.3867,
+        "paragraph_openers_with_topic_rate": 1.0,
+        "punctuation_boundary_pass_rate": 1.0,
+        "within_article_exact_sentence_repeat_rate": 0.0,
+        "across_corpus_exact_sentence_repeat_rate": 0.0,
+        "within_article_repeated_2gram_rate": 0.2181,
+        "within_article_repeated_3gram_rate": 0.1452,
+        "training_sentence_exact_hit_rate": 0.155,
+        "training_sentence_types": 81294,
+        "mean_reported_inference_seconds_per_article": 0.07439,
+        "mean_sentences_per_article": 6.0
+      }
+    }
+  }
+}

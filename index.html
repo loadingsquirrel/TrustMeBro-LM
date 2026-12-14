@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f6ef"><link rel="icon" href="/brand/mark.svg" type="image/svg+xml">
+<title>TrustMeBro — 据可靠消息 [1]</title>
+<style>
+  :root{color-scheme:light;--paper:#f4f2ec;--card:#fffefa;--ink:#1c2928;--muted:#74807a;--line:#e6e4dc;--green:#245c4e;--green2:#e6eee8;--orange:#e79b55;--shadow:0 18px 52px #2433290c}
+  *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 "Microsoft YaHei","PingFang SC",system-ui,sans-serif;min-height:100vh}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #8ab49c;outline-offset:2px}
+  .shell{max-width:1280px;margin:auto;padding:28px 36px 46px}.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:36px}.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:.01em}.brandmark{width:38px;height:38px;border-radius:13px;background:var(--green);display:grid;place-items:center;color:#fff;font-size:20px;box-shadow:0 5px 14px #245c4e2b}.brand small{display:block;font-size:11px;color:var(--muted);font-weight:500;letter-spacing:.12em;margin-top:-3px}.headtools{display:flex;align-items:center;gap:9px}.lang-toggle{border:1px solid #d8ded7;background:#fff;border-radius:9px;color:var(--green);font-size:11px;font-weight:700;padding:8px 10px}.local{display:inline-flex;gap:8px;align-items:center;color:#60746b;font-size:12px;background:#e9eee8;padding:8px 12px;border-radius:30px}.dot{width:7px;height:7px;background:#5eaa79;border-radius:50%;box-shadow:0 0 0 3px #5eaa7920}
+  .intro{margin:0 0 26px}.eyebrow{color:var(--green);font-size:11px;font-weight:750;letter-spacing:.17em;text-transform:uppercase}.intro h1{font-family:"Songti SC","Noto Serif CJK SC",serif;font-weight:600;font-size:clamp(29px,4vw,43px);letter-spacing:.025em;margin:8px 0 5px}.intro p{color:var(--muted);margin:0;font-size:14px}.layout{display:grid;grid-template-columns:minmax(310px,390px) minmax(0,1fr);gap:22px;align-items:start}.panel{background:var(--card);border:1px solid var(--line);border-radius:19px;box-shadow:var(--shadow)}.controls{padding:24px 24px 22px}.panelhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}.panelhead h2{font-size:16px;margin:0;font-weight:700}.step{color:var(--muted);font-size:11px;letter-spacing:.08em}.field{margin-bottom:19px}.labelrow{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}.labelrow label,.label{font-weight:650;font-size:13px}.hint{font-size:11px;color:#8a928c}.topicbox{position:relative}.topicbox input{width:100%;height:45px;border:1px solid #dcdfd7;background:#fff;border-radius:10px;padding:0 42px 0 13px;color:var(--ink)}.topicbox input::placeholder{color:#a3aaa3}.topic-symbol{position:absolute;right:13px;top:9px;color:#97a39a;font-size:18px}.select-wrap select{appearance:none;width:100%;height:43px;padding:0 38px 0 12px;border:1px solid #dcdfd7;border-radius:10px;background:#fff;color:var(--ink)}.select-wrap{position:relative}.select-wrap:after{content:"⌄";position:absolute;right:14px;top:7px;color:#829087;pointer-events:none}.ranges{display:grid;gap:15px;padding:2px 1px 1px}.range-item{display:grid;grid-template-columns:1fr auto;gap:4px 12px}.range-item label{font-size:12px;font-weight:600}.value{font-variant-numeric:tabular-nums;font-size:12px;color:var(--green);font-weight:700;min-width:52px;text-align:right}.range-item input[type=range]{grid-column:1/3;width:100%;height:4px;accent-color:var(--green);margin:7px 0 3px}.ends{grid-column:1/3;display:flex;justify-content:space-between;color:#9aa19a;font-size:10px;margin-top:-3px}.seedrow{display:flex;gap:8px}.seedrow input{min-width:0;width:100%;height:41px;border:1px solid #dcdfd7;border-radius:9px;padding:0 11px;font-variant-numeric:tabular-nums}.iconbtn{width:42px;flex:0 0 42px;border:1px solid var(--line);border-radius:9px;background:#fff;color:#63746a;font-size:17px}.fineprint{display:flex;gap:9px;padding:11px 12px;background:#f5f4ef;border-radius:9px;color:#6c7770;font-size:11px;line-height:1.55;margin-top:2px}.fineprint span:first-child{color:#b18a4c}.generate{width:100%;height:48px;border:0;border-radius:11px;background:var(--green);color:white;font-weight:700;letter-spacing:.03em;margin-top:19px;box-shadow:0 5px 13px #245c4e27;transition:transform .15s,background .15s}.generate:hover{background:#1b4e41;transform:translateY(-1px)}.generate:disabled{opacity:.65;cursor:wait;transform:none}.generate .arrow{font-size:17px;margin-left:8px}
+  .rightcol{display:grid;gap:18px}.result{min-height:440px;display:flex;flex-direction:column;padding:23px 25px 19px}.resulttop{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #efeee8;padding-bottom:15px}.resulttop h2{font-size:14px;margin:0;font-weight:700}.resulttop .sub{color:#9aa19a;font-size:11px;margin-left:9px;font-weight:450}.actions{display:flex;gap:7px}.action{background:white;border:1px solid var(--line);border-radius:8px;padding:7px 10px;color:#58645d;font-size:11px}.action:hover{background:#f4f6f2;border-color:#cbd7cf}.action:disabled{opacity:.5;cursor:not-allowed}.prose{white-space:pre-wrap;overflow-wrap:anywhere;flex:1;padding:22px 8px 17px 2px;font-family:"Songti SC","Noto Serif CJK SC",serif;font-size:17px;line-height:2.05;color:#35413b}.empty{display:grid;place-content:center;text-align:center;min-height:290px;color:#8c978f}.emptyicon{font-size:32px;color:#c2c9c0;margin-bottom:8px}.empty strong{font:600 15px/1.5 "Microsoft YaHei",sans-serif;color:#647169}.empty span{font-size:12px;margin-top:4px}.resultfoot{border-top:1px solid #efeee8;padding-top:12px;display:flex;justify-content:space-between;gap:12px;color:#9aa19a;font-size:11px}.status{display:flex;gap:7px;align-items:center}.status-ind{width:6px;height:6px;border-radius:50%;background:#87a88e}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.stat{padding:14px 15px}.stat .k{font-size:10px;color:#89938d;letter-spacing:.05em}.stat .v{font-size:16px;font-weight:700;margin-top:5px;font-variant-numeric:tabular-nums}.stat .unit{font-weight:500;color:#89938d;font-size:11px;margin-left:3px}.below{display:flex;justify-content:space-between;color:#959d97;font-size:10px;padding:0 3px}.spinner{display:inline-block;width:13px;height:13px;vertical-align:-2px;border:2px solid #ffffff80;border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite;margin-right:8px}@keyframes spin{to{transform:rotate(360deg)}}
+  @media(max-width:850px){.shell{padding:22px 20px 34px}.layout{grid-template-columns:minmax(280px,350px) minmax(0,1fr);gap:15px}.controls{padding:20px}.result{padding:19px;min-height:400px}.stats{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:650px){.shell{padding:17px 14px 28px}.topbar{margin-bottom:28px}.intro{margin-bottom:20px}.layout{grid-template-columns:1fr}.controls{order:1}.rightcol{order:2}.result{min-height:340px}.prose{font-size:16px}.stats{grid-template-columns:repeat(2,1fr)}.brand{font-size:14px}.local{font-size:10px;padding:7px 9px}}
+</style>
+<style>
+  :root{color-scheme:light;--paper:#f8f6ef;--card:#fffefa;--ink:#191917;--muted:#77746e;--line:#dedbd2;--green:#c93724;--green2:#f5e7e2;--orange:#c93724;--shadow:0 14px 38px #1919170a}
+  body{background:var(--paper);color:var(--ink);font-family:Inter,Arial,"Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+  button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c9372460;outline-offset:3px}
+  .shell{max-width:1220px;padding-top:34px}
+  .topbar{padding-bottom:18px;margin-bottom:44px;border-bottom:1px solid var(--line)}
+  .brand{gap:9px;align-items:baseline;color:var(--ink)}
+  .brandmark{display:block;width:auto;height:auto;padding:0;border-radius:0;background:none;color:var(--ink);box-shadow:none;font-family:Georgia,"Times New Roman","Songti SC",serif;font-size:27px;line-height:1;font-weight:900;letter-spacing:-.075em;white-space:nowrap}
+  .brandmark sup{position:relative;top:-.12em;margin-left:3px;color:var(--green);font:bold 11px/1 Georgia,serif;letter-spacing:0}
+  .brand small{display:block;margin:0 0 0 8px;color:#79746d;font-family:Georgia,"Times New Roman",serif;font-size:11px;font-weight:700;letter-spacing:.08em;white-space:nowrap}
+  .headtools{gap:10px}
+  .lang-toggle{border:1px solid var(--line);border-radius:3px;background:transparent;color:var(--ink);font-size:11px;padding:8px 11px}
+  .local{border-radius:3px;background:transparent;color:#6e6a64;border:1px solid var(--line);font-size:11px;padding:7px 10px}
+  .dot{background:#69846b;box-shadow:none}
+  .intro{max-width:850px;margin:0 0 31px}
+  .eyebrow{color:#77746e;font:700 10px/1.3 Georgia,"Times New Roman",serif;letter-spacing:.18em}
+  .intro h1{display:block;margin:13px 0 8px;color:var(--ink);font-family:Georgia,"Times New Roman","Songti SC","Noto Serif CJK SC",serif;font-size:clamp(34px,5vw,54px);line-height:1.12;font-weight:700;letter-spacing:-.035em}
+  .intro p{color:#6f6b64;font-size:14px;line-height:1.8}
+  .layout{gap:20px}
+  .panel{border-color:var(--line);border-radius:4px;box-shadow:var(--shadow)}
+  .controls,.result{background:var(--card)}
+  .controls{padding:24px}
+  .panelhead{padding-bottom:13px;border-bottom:1px solid var(--line);margin-bottom:19px}
+  .panelhead h2,.resulttop h2{font-family:Georgia,"Times New Roman","Songti SC",serif;color:var(--ink);letter-spacing:.01em}
+  .step{font-family:Georgia,"Times New Roman",serif;letter-spacing:.06em}
+  .topicbox input,.select-wrap select,.seedrow input{border-color:#d8d5cc;border-radius:3px;background:#fffefa;color:var(--ink)}
+  .topicbox input:focus,.select-wrap select:focus,.seedrow input:focus{border-color:#c93724}
+  .range-item input[type=range]{accent-color:var(--green)}
+  .value{color:var(--green)}
+  .iconbtn,.action{border-color:var(--line);border-radius:3px;background:#fffefa;color:#514d47}
+  .iconbtn:hover,.action:hover{background:#f5f1e8;border-color:#c9c2b4}
+  .fineprint{border-left:2px solid var(--green);border-radius:0;background:#f4f1e8;color:#68645d}
+  .fineprint span:first-child{color:var(--green)}
+  .generate{border-radius:3px;background:var(--green);box-shadow:none;letter-spacing:.04em}
+  .generate:hover{background:#a82c1d}
+  .result{min-height:440px;padding:23px 25px 19px}
+  .resulttop,.resultfoot{border-color:var(--line)}
+  .prose{color:#272622;font-family:Georgia,"Times New Roman","Songti SC","Noto Serif CJK SC",serif;font-size:17px;line-height:2.05}
+  .empty strong{font-family:Georgia,"Times New Roman","Songti SC",serif;color:#5f5b54}
+  .stats .panel{background:#fffefa;box-shadow:none}
+  .stat .v{color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+  .below{font-family:Georgia,"Times New Roman",serif;letter-spacing:.04em}
+  .reference{position:relative;display:inline-block;vertical-align:super;margin-left:2px;font:700 12px/1 Georgia,"Times New Roman",serif;z-index:2}
+  .reference>summary{display:inline-block;list-style:none;cursor:pointer;color:var(--green);font:700 12px/1 Georgia,"Times New Roman",serif;letter-spacing:-.02em}
+  .reference>summary::-webkit-details-marker{display:none}
+  .reference>summary:hover{text-decoration:underline;text-underline-offset:3px}
+  .ref-card{display:none;min-width:250px;max-width:min(360px,calc(100vw - 40px));padding:14px 16px;background:#fffefa;border:1px solid var(--line);border-left:3px solid var(--green);box-shadow:0 12px 30px #19191718;color:var(--ink);font:12px/1.6 Inter,Arial,"Microsoft YaHei",sans-serif;white-space:normal;text-align:left}
+  .reference[open]>.ref-card{display:block}
+  .hero-reference>.ref-card{position:absolute;left:0;top:1.5em}
+  .ref-label{display:block;margin-bottom:5px;color:#817b72;font-size:9px;font-weight:800;letter-spacing:.13em}
+  .citation{display:block;margin-bottom:8px;color:var(--ink);font-family:Georgia,"Times New Roman",serif;font-size:14px}
+  .ref-card p{margin:5px 0 0;color:#5b5750;font:12px/1.65 Inter,Arial,"Microsoft YaHei",sans-serif}
+  .article-reference{display:block;margin:16px 0 0;padding-top:10px;border-top:1px solid var(--line);vertical-align:baseline}
+  .article-reference>summary{vertical-align:baseline}
+  .article-reference>.ref-card{position:static;margin-top:9px;max-width:460px;box-shadow:none}
+  @media(max-width:850px){.shell{padding:24px 20px 34px}.topbar{margin-bottom:34px}}
+  @media(max-width:650px){.shell{padding:18px 14px 28px}.topbar{align-items:flex-start;margin-bottom:28px;padding-bottom:14px}.brand{align-items:baseline;gap:5px}.brandmark{font-size:23px}.brand small{font-size:9px;margin-left:2px}.headtools{gap:6px}.local{font-size:0;padding:8px}.local .dot{width:7px;height:7px}.intro{margin-bottom:21px}.intro h1{font-size:clamp(31px,9vw,43px)}.layout{grid-template-columns:1fr}.controls{order:1}.rightcol{order:2}.result{min-height:340px;padding:18px}.prose{font-size:16px}.stats{grid-template-columns:repeat(2,1fr)}}
+  @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<main class="shell">
+  <header class="topbar"><div class="brand"><div class="brandmark" aria-label="TrustMeBro">TrustMeBro<sup>[1]</sup></div><div><small data-i18n="brandSub">Nano · 182K</small></div></div><div class="headtools"><button id="uiLanguage" class="lang-toggle" type="button" aria-label="Switch interface language">EN</button><div class="local"><span class="dot"></span><span id="localState" data-i18n="localReady">本机运行 · 无需联网</span></div></div></header>
+  <section class="intro"><div class="eyebrow">INTELLIGENCE IS OPTIONAL. GRAMMAR IS MANDATORY.</div><h1 id="heroTitle">据可靠消息</h1><p data-i18n="heroDesc">选一个话题，给逻辑一点自由。其余交给本地模型。</p></section>
+  <div class="layout">
+    <section class="panel controls" aria-labelledby="controlsTitle">
+      <div class="panelhead"><h2 id="controlsTitle" data-i18n="controlsTitle">创作设置</h2><span class="step" data-i18n="step">STEP 01 / 生成参数</span></div>
+      <div class="field"><div class="labelrow"><label for="topic" data-i18n="topicLabel">文章主题</label><span class="hint" data-i18n="topicHint">1–60 字符，不加句末标点</span></div><div class="topicbox"><input id="topic" maxlength="120" value="时间" placeholder="例如：会开花的闹钟" autocomplete="off"><span class="topic-symbol" aria-hidden="true">⌕</span></div></div>
+      <div class="field"><div class="labelrow"><label for="style" data-i18n="styleLabel">表达风格</label><span class="hint" data-i18n="styleHint">选择文章语气</span></div><div class="select-wrap"><select id="style"><option value="学术" data-i18n="styleAcademic">学术</option><option value="哲学" data-i18n="stylePhilosophy">哲学</option><option value="经济" data-i18n="styleEconomics">经济</option><option value="科学" data-i18n="styleScience">科学</option><option value="纯荒诞" data-i18n="stylePure">纯荒诞</option></select></div></div>
+      <div class="field"><div class="labelrow"><label for="outputLanguage" data-i18n="outputLabel">输出语言</label><span class="hint" data-i18n="outputHint">生成文章的语言</span></div><div class="select-wrap"><select id="outputLanguage"><option value="zh" data-i18n="langChinese">中文</option><option value="en" data-i18n="langEnglish">English</option></select></div></div>
+      <div class="field"><div class="labelrow"><label for="length" data-i18n="lengthLabel">文章长度</label><span class="value"><span id="lengthVal">6</span> <span data-i18n="sentences">句</span></span></div><div class="range-item"><input id="length" type="range" min="3" max="18" step="1" value="6" aria-label="文章句数"><div class="ends"><span data-i18n="lengthMin">3 句</span><span data-i18n="lengthMax">18 句</span></div></div></div>
+      <div class="field"><div class="labelrow"><span class="label" data-i18n="absurdConflict">荒诞与矛盾</span><span class="hint" data-i18n="directionHint">影响内容走向</span></div><div class="ranges">
+        <div class="range-item"><label for="absurd" data-i18n="absurdLabel">荒诞程度</label><output class="value" id="absurdVal">72</output><input id="absurd" type="range" min="0" max="100" step="1" value="72"><div class="ends"><span data-i18n="restrained">克制</span><span data-i18n="wild">放飞</span></div></div>
+        <div class="range-item"><label for="conflict" data-i18n="conflictLabel">矛盾程度</label><output class="value" id="conflictVal">38</output><input id="conflict" type="range" min="0" max="100" step="1" value="38"><div class="ends"><span data-i18n="coherent">连贯</span><span data-i18n="contradictory">自相矛盾</span></div></div>
+      </div></div>
+      <div class="field"><div class="labelrow"><label for="temperature" data-i18n="temperatureLabel">Temperature</label><span class="value" id="tempVal">0.85</span></div><div class="range-item"><input id="temperature" type="range" min="0.5" max="1.4" step="0.05" value="0.85" aria-label="Temperature"><div class="ends"><span data-i18n="tempStable">0.50 稳定</span><span data-i18n="tempRandom">1.40 随机</span></div></div></div>
+      <div class="field"><div class="labelrow"><label for="seed" data-i18n="seedLabel">随机种子</label><span class="hint" data-i18n="seedHint">相同设置可复现</span></div><div class="seedrow"><input id="seed" type="number" min="0" max="2147483647" step="1" value="42"><button type="button" class="iconbtn" id="rollSeed" aria-label="随机生成种子" title="随机生成种子">⟳</button></div></div>
+      <div class="fineprint"><span>✳</span><span data-i18n="fineprint">每段最多三句，共享上文。主题按原文填入，请使用名词短语。</span></div>
+      <button class="generate" id="generate" type="button"><span data-i18n="generate">生成文章</span> <span class="arrow">↗</span></button>
+    </section>
+    <div class="rightcol">
+      <section class="panel result" aria-labelledby="resultTitle"><div class="resulttop"><div><h2 id="resultTitle" style="display:inline" data-i18n="resultTitle">生成结果</h2><span class="sub" id="resultSub" data-i18n="resultWaiting">等待灵感启动</span></div><div class="actions"><button class="action" id="copy" type="button" disabled data-i18n="copy">复制</button><button class="action" id="download" type="button" disabled data-i18n="download">导出 .txt</button></div></div>
+        <div id="prose" class="prose" aria-live="polite"><div class="empty"><div class="emptyicon" aria-hidden="true">❋</div><strong data-i18n="emptyTitle">每个话题，都值得一个离谱的解释。</strong><span data-i18n="emptyDesc">调整参数，然后开始生成。</span></div></div>
+        <div class="resultfoot"><span class="status"><span class="status-ind" id="statusDot"></span><span id="statusText" data-i18n="checking">模型正在检查状态…</span></span><span id="resultMeta" data-i18n="localInference">TrustMeBro · 本地推理</span></div>
+      </section>
+      <section class="stats" aria-label="模型信息" data-i18n-aria="modelInfo">
+        <div class="panel stat"><div class="k" data-i18n="modelParams">模型参数</div><div class="v" id="params">—</div></div><div class="panel stat"><div class="k" data-i18n="trainingSteps">训练步数</div><div class="v" id="steps">—</div></div><div class="panel stat"><div class="k" data-i18n="validationLoss">验证损失</div><div class="v" id="loss">—</div></div><div class="panel stat"><div class="k" data-i18n="inferenceDevice">推理设备</div><div class="v" id="device"><span id="deviceName">本机</span><span class="unit" data-i18n="local">本地</span></div></div>
+      </section>
+      <div class="below"><span>Intelligence is optional. Grammar is mandatory.</span><span data-i18n="privateOffline">离线 · 本机推理</span></div>
+    </div>
+  </div>
+</main>
+<script>
+(()=>{
+  const $=id=>document.getElementById(id), fields=['topic','style','outputLanguage','length','absurd','conflict','temperature','seed'];
+  const ui={
+    zh:{brandSub:'Nano · 182K',localReady:'本机运行 · 无需联网',localWaiting:'等待本地服务',heroTitle:'据可靠消息',heroDesc:'选一个话题，让逻辑稍作休假。其余交给本地模型。',controlsTitle:'创作设置',step:'STEP 01 / 生成参数',topicLabel:'文章主题',topicHint:'1–60 字符，不加句末标点',topicPlaceholder:'例如：会开花的闹钟',styleLabel:'表达风格',styleHint:'选择文章语气',styleAcademic:'学术',stylePhilosophy:'哲学',styleEconomics:'经济',styleScience:'科学',stylePure:'纯荒诞',outputLabel:'输出语言',outputHint:'生成文章的语言',langChinese:'中文',langEnglish:'English',lengthLabel:'文章长度',sentences:'句',lengthMin:'3 句',lengthMax:'18 句',absurdConflict:'荒诞与矛盾',directionHint:'影响内容走向',absurdLabel:'荒诞程度',restrained:'克制',wild:'放飞',conflictLabel:'矛盾程度',coherent:'连贯',contradictory:'自相矛盾',temperatureLabel:'Temperature',tempStable:'0.50 稳定',tempRandom:'1.40 随机',seedLabel:'随机种子',seedHint:'相同设置可复现',rollSeed:'随机生成种子',fineprint:'每段最多三句，共享上文。主题按原文填入，请使用名词短语。',generate:'生成文章',resultTitle:'生成结果',resultWaiting:'等待灵感启动',copy:'复制',copied:'已复制',download:'导出 .txt',emptyTitle:'每个话题，都值得一个离谱的解释。',emptyDesc:'调整参数，然后开始生成。',checking:'模型正在检查状态…',localInference:'TrustMeBro · 本地推理',modelInfo:'模型信息',modelParams:'模型参数',trainingSteps:'训练步数',validationLoss:'验证损失',inferenceDevice:'推理设备',local:'本地',privateOffline:'离线 · 本机推理',ready:'模型已就绪',connectError:'无法连接模型服务',pleaseStart:'请先启动本地服务',generating:'正在生成…',generationBusy:'正在组织一套说法…',generatingStatus:'本地模型推理中',emptyTopic:'请先输入文章主题',topicTooLong:'主题请控制在 60 个字符以内',topicPunctuation:'主题短语请勿以句末标点结尾',badSeed:'随机种子须为 0 至 2147483647 的整数',badResponse:'服务返回了无法读取的内容',noText:'模型没有返回文本',generationFailed:'生成暂不可用',serviceError:'模型服务未响应',failed:'生成失败',retry:'请确认本地服务已启动后重试。',success:'生成完成 · 本地推理',seconds:'秒',seedWord:'种子',clipboardError:'剪贴板不可用，请手动选择并复制',copyAria:'复制',uiSwitchAria:'Switch interface language',citationOpen:'Open reference note',uiCitation:'INTERFACE NOTE',articleCitation:'ARTICLE NOTE'},
+    en:{brandSub:'Nano · 182K',localReady:'Running locally · No internet required',localWaiting:'Waiting for local service',heroTitle:'According to reliable sources',heroDesc:'Choose a subject; let logic take a short leave. Your local model takes it from here.',controlsTitle:'Writing settings',step:'STEP 01 / GENERATION',topicLabel:'Article topic',topicHint:'1–60 characters · No ending punctuation',topicPlaceholder:'For example: a clock that blooms',styleLabel:'Writing style',styleHint:'Choose a voice',styleAcademic:'Academic',stylePhilosophy:'Philosophical',styleEconomics:'Economic',styleScience:'Scientific',stylePure:'Pure absurdity',outputLabel:'Output language',outputHint:'Language of the generated article',langChinese:'中文',langEnglish:'English',lengthLabel:'Article length',sentences:'sentences',lengthMin:'3 sentences',lengthMax:'18 sentences',absurdConflict:'Absurdity & contradiction',directionHint:'Shape the direction',absurdLabel:'Absurdity',restrained:'Restrained',wild:'Unhinged',conflictLabel:'Contradiction',coherent:'Coherent',contradictory:'Self-contradictory',temperatureLabel:'Temperature',tempStable:'0.50 Steady',tempRandom:'1.40 Random',seedLabel:'Random seed',seedHint:'Repeat settings to reproduce',rollSeed:'Generate a random seed',fineprint:'Up to three sentences share context. Use a singular noun phrase. Your topic is inserted verbatim.',generate:'Generate article',resultTitle:'Your article',resultWaiting:'Waiting for inspiration',copy:'Copy',copied:'Copied',download:'Export .txt',emptyTitle:'Every topic deserves a wildly unlikely explanation.',emptyDesc:'Adjust the settings, then generate.',checking:'Checking model status…',localInference:'TrustMeBro · Local inference',modelInfo:'Model information',modelParams:'Parameters',trainingSteps:'Training steps',validationLoss:'Validation loss',inferenceDevice:'Inference device',local:'Local',privateOffline:'Offline · Local inference',ready:'Model ready',connectError:'Cannot reach model service',pleaseStart:'Start the local service first',generating:'Generating…',generationBusy:'Putting together an explanation…',generatingStatus:'Running local inference',emptyTopic:'Enter a topic first',topicTooLong:'Keep the topic within 60 characters',topicPunctuation:'Enter a topic phrase without sentence-ending punctuation',badSeed:'Seed must be an integer from 0 to 2147483647',badResponse:'The service returned unreadable data',noText:'The model returned no text',generationFailed:'Generation unavailable',serviceError:'Model service did not respond',failed:'Generation failed',retry:'Check that the local service is running, then try again.',success:'Generated · Local inference',seconds:'sec',seedWord:'seed',clipboardError:'Clipboard unavailable. Select and copy the text manually.',copyAria:'Copy',uiSwitchAria:'切换界面语言',citationOpen:'打开参考文献说明',uiCitation:'界面脚注',articleCitation:'正文附注'}
+  };
+  let language='zh',lastText='',serverReady=false,busy=false,subKey='resultWaiting',statusKey='checking',statusTone='idle',lastResult=null,copyResetTimer=0;
+  const fmtNum=v=>{let n=Number(v);if(!Number.isFinite(n))return '—';if(n>=1e6)return (n/1e6).toFixed(n%1e6?1:0)+'M';if(n>=1e3)return (n/1e3).toFixed(n%1e3?1:0)+'K';return String(n)};
+  const tr=key=>ui[language][key]||ui.zh[key]||key;
+  function referenceDetails(kind){
+    const details=document.createElement('details');details.className='reference '+(kind==='hero'?'hero-reference':'article-reference');
+    const summary=document.createElement('summary');summary.textContent='[1]';summary.setAttribute('aria-label',tr('citationOpen'));summary.title=tr('citationOpen');
+    const card=document.createElement('span');card.className='ref-card';
+    const label=document.createElement('span');label.className='ref-label';label.textContent=tr(kind==='hero'?'uiCitation':'articleCitation');
+    const cite=document.createElement('strong');cite.className='citation';cite.textContent='[1] Trust me, bro.';
+    const zh=document.createElement('p');zh.lang='zh-CN';zh.textContent='中文说明：这篇文章唯一的依据是“信我，兄弟”。语气已经到位，证据还在路上。';
+    const en=document.createElement('p');en.lang='en';en.textContent='English note: Its sole authority is “Trust me, bro.” The confidence is here; the evidence is still on its way.';
+    card.append(label,cite,zh,en);details.append(summary,card);return details;
+  }
+  function renderHero(){const h=$('heroTitle');h.replaceChildren(document.createTextNode(tr('heroTitle')+' '),referenceDetails('hero'))}
+  function renderArticle(){const p=$('prose');p.replaceChildren(document.createTextNode(lastText),referenceDetails('article'))}
+  const styleName=value=>{const key={'学术':'styleAcademic','哲学':'stylePhilosophy','经济':'styleEconomics','科学':'styleScience','纯荒诞':'stylePure'}[value];return key?tr(key):value};
+  function renderSub(){if(lastResult&&subKey==='success')$('resultSub').textContent=lastResult.topic+' · '+styleName(lastResult.style);else $('resultSub').textContent=tr(subKey)}
+  function renderStatus(){ $('statusText').textContent=tr(statusKey);$('statusDot').style.background=statusTone==='error'?'#cf795e':statusTone==='ready'?'#5eaa79':statusTone==='busy'?'#d7a35b':'#87a88e';$('localState').textContent=tr(serverReady?'localReady':'localWaiting'); }
+  function renderMeta(){if(lastResult){$('resultMeta').textContent=lastResult.seconds+' '+tr('seconds')+' · '+tr('seedWord')+' '+lastResult.seed}else $('resultMeta').textContent=tr('localInference')}
+  function renderLanguage(){
+    document.documentElement.lang=language==='zh'?'zh-CN':'en';document.title=language==='zh'?'TrustMeBro — 据可靠消息 [1]':'TrustMeBro — According to reliable sources [1]';
+    document.querySelectorAll('[data-i18n]').forEach(el=>{const key=el.dataset.i18n;if(key==='deviceName')return;el.textContent=tr(key)});renderHero();if(lastText)renderArticle();
+    document.querySelectorAll('[data-i18n-aria]').forEach(el=>el.setAttribute('aria-label',tr(el.dataset.i18nAria)));
+    $('uiLanguage').textContent=language==='zh'?'EN':'中文';$('uiLanguage').setAttribute('aria-label',tr('uiSwitchAria'));
+    $('topic').placeholder=tr('topicPlaceholder');$('topic').maxLength=120;$('length').setAttribute('aria-label',language==='zh'?'文章句数':'Article length in sentences');$('temperature').setAttribute('aria-label','Temperature');$('rollSeed').setAttribute('aria-label',tr('rollSeed'));$('rollSeed').title=tr('rollSeed');$('copy').setAttribute('aria-label',tr('copyAria'));
+    if(!lastText&&$('prose').querySelector('.empty')){$('prose').querySelector('.empty strong').textContent=tr('emptyTitle');$('prose').querySelector('.empty span').textContent=tr('emptyDesc')}
+    if($('copy').textContent===ui.zh.copied||$('copy').textContent===ui.en.copied)$('copy').textContent=tr('copied');else $('copy').textContent=tr('copy');
+    const btn=$('generate');btn.innerHTML=busy?'<span class="spinner"></span>'+tr('generating'):'<span data-i18n="generate">'+tr('generate')+'</span> <span class="arrow">↗</span>';btn.disabled=busy;
+    renderSub();renderStatus();renderMeta();
+  }
+  function updateRanges(){ $('lengthVal').textContent=$('length').value; $('absurdVal').textContent=$('absurd').value; $('conflictVal').textContent=$('conflict').value; $('tempVal').textContent=Number($('temperature').value).toFixed(2); }
+  ['length','absurd','conflict','temperature'].forEach(id=>$(id).addEventListener('input',updateRanges));
+  $('rollSeed').addEventListener('click',()=>{$('seed').value=Math.floor(Math.random()*2147483648)});
+  $('uiLanguage').addEventListener('click',()=>{language=language==='zh'?'en':'zh';renderLanguage()});
+  async function loadInfo(){try{const r=await fetch('/info',{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();$('params').textContent=fmtNum(d.params);$('steps').textContent=fmtNum(d.steps);$('loss').textContent=Number.isFinite(Number(d.loss))?Number(d.loss).toFixed(3):'—';$('deviceName').textContent=d.device|| (language==='zh'?'本机':'This device');serverReady=true;subKey='resultWaiting';statusKey='ready';statusTone='ready';renderLanguage()}catch(e){serverReady=false;subKey='connectError';statusKey='connectError';statusTone='error';renderLanguage()}}
+  function setBusy(value){busy=value;renderLanguage()}
+  function setStatus(key,tone){statusKey=key;statusTone=tone;renderStatus()}
+  function setSub(key){subKey=key;renderSub()}
+  function punctuationAtEnd(value){return /[.!?。！？…．｡]+$/u.test(value)}
+  async function generate(){
+    const topic=$('topic').value.trim(),rawSeed=$('seed').value;
+    if(!topic){$('topic').focus();setSub('emptyTopic');return}
+    if(Array.from(topic).length>60){setSub('topicTooLong');return}
+    if(punctuationAtEnd(topic)){setSub('topicPunctuation');return}
+    const seed=Number(rawSeed);if(!Number.isInteger(seed)||seed<0||seed>2147483647){$('seed').focus();setSub('badSeed');return}
+    const body={topic,style:$('style').value,lang:$('outputLanguage').value,length:Number($('length').value),absurd:Number($('absurd').value),conflict:Number($('conflict').value),temperature:Number($('temperature').value),seed};
+    setBusy(true);setSub('generationBusy');setStatus('generatingStatus','busy');
+    try{const start=performance.now(),r=await fetch('/generate',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});let d;try{d=await r.json()}catch{throw Error(tr('badResponse'))}if(!r.ok||d.error)throw Error(d.error||('HTTP '+r.status));if(typeof d.text!=='string'||!d.text.trim())throw Error(tr('noText'));lastText=d.text.trim();renderArticle();$('copy').disabled=false;$('download').disabled=false;lastResult={topic:body.topic,style:body.style,seed,seconds:(Number.isFinite(Number(d.seconds))?Number(d.seconds):((performance.now()-start)/1000)).toFixed(2)};setSub('success');subKey='success';serverReady=true;setStatus('success','ready');renderMeta()}catch(e){lastText='';lastResult=null;$('copy').disabled=true;$('download').disabled=true;$('prose').textContent=tr('failed')+': '+(e.message||tr('retry'));subKey='generationFailed';renderSub();setStatus('serviceError','error')}finally{setBusy(false);if(lastResult){subKey='success';renderSub();setStatus('success','ready')}}
+  }
+  $('generate').addEventListener('click',generate);
+  $('outputLanguage').addEventListener('change',()=>{const topic=$('topic');if(topic.value==='时间'&&$('outputLanguage').value==='en')topic.value='the night train';else if(topic.value==='the night train'&&$('outputLanguage').value==='zh')topic.value='时间'});
+  fields.forEach(id=>$(id).addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();generate()}}));
+  $('copy').addEventListener('click',async()=>{if(!lastText)return;try{await navigator.clipboard.writeText(lastText);$('copy').textContent=tr('copied');clearTimeout(copyResetTimer);copyResetTimer=setTimeout(()=>$('copy').textContent=tr('copy'),1500)}catch{setSub('clipboardError')}});
+  $('download').addEventListener('click',()=>{if(!lastText)return;const blob=new Blob([lastText],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='TrustMeBro-'+new Date().toISOString().slice(0,10)+'.txt';document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url)});
+  updateRanges();renderLanguage();loadInfo();
+})();
+</script>
+</body>
+</html>
+
+
+
+
+
+
+

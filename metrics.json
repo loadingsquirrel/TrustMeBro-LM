@@ -1,0 +1,70 @@
+{
+  "recall": {
+    "zh": {
+      "correct": 239,
+      "shuffled": 15,
+      "n": 239
+    },
+    "en": {
+      "correct": 243,
+      "shuffled": 12,
+      "n": 243
+    }
+  },
+  "zh": {
+    "test_nll": 0.9860318906301027,
+    "free_reference_hits": 100,
+    "free_total": 100,
+    "rates": {
+      "0/0": {
+        "paired": 0,
+        "odd": 0,
+        "n": 150
+      },
+      "0/100": {
+        "paired": 150,
+        "odd": 0,
+        "n": 150
+      },
+      "100/0": {
+        "paired": 0,
+        "odd": 137,
+        "n": 150
+      },
+      "100/100": {
+        "paired": 150,
+        "odd": 100,
+        "n": 150
+      }
+    },
+    "temperature_changed_of_20": 17
+  },
+  "en": {
+    "test_nll": 1.0422724173704783,
+    "free_reference_hits": 100,
+    "free_total": 100,
+    "rates": {
+      "0/0": {
+        "paired": 0,
+        "odd": 0,
+        "n": 150
+      },
+      "0/100": {
+        "paired": 150,
+        "odd": 0,
+        "n": 150
+      },
+      "100/0": {
+        "paired": 0,
+        "odd": 133,
+        "n": 150
+      },
+      "100/100": {
+        "paired": 150,
+        "odd": 100,
+        "n": 150
+      }
+    },
+    "temperature_changed_of_20": 18
+  }
+}

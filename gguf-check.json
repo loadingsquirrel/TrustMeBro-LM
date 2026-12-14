@@ -1,0 +1,88 @@
+[
+  {
+    "prompt": "<zh><science><A1><C1>",
+    "ids": [
+      10,
+      7,
+      2,
+      4,
+      534,
+      616,
+      37,
+      499,
+      546,
+      485,
+      616,
+      435,
+      477,
+      395
+    ],
+    "python": "根据观测日志，<主题>所对应的海平面的退休年龄已经结束，却又尚未开始。",
+    "llama_cpp": "根据观测日志，<主题>所对应的海平面的退休年龄已经结束，却又尚未开始。",
+    "match": true
+  },
+  {
+    "prompt": "<en><academic><A1><C0>",
+    "ids": [
+      11,
+      6,
+      2,
+      3,
+      71,
+      28,
+      37,
+      18,
+      216,
+      15,
+      374,
+      36
+    ],
+    "python": "In a footnote no one requested, <主题> can postpone the weather's retirement plan.",
+    "llama_cpp": "In a footnote no one requested, <主题> can postpone the weather's retirement plan.",
+    "match": true
+  },
+  {
+    "prompt": "<zh><philosophy><A1><C0>",
+    "ids": [
+      10,
+      5,
+      2,
+      3,
+      413,
+      616,
+      37,
+      404,
+      470,
+      408,
+      430,
+      441,
+      546,
+      395
+    ],
+    "python": "从存在的角度看，<主题>与存在之间的分歧取决于海平面的退休年龄。",
+    "llama_cpp": "从存在的角度看，<主题>与存在之间的分歧取决于海平面的退休年龄。",
+    "match": true
+  },
+  {
+    "prompt": "<en><economics><A1><C1>",
+    "ids": [
+      11,
+      9,
+      2,
+      4,
+      73,
+      28,
+      37,
+      620,
+      374,
+      21,
+      212,
+      32,
+      197,
+      36
+    ],
+    "python": "In the central bank's teacup, <主题> as described by the weather's retirement plan is perfectly still, while at the same moment it is moving at full speed.",
+    "llama_cpp": "In the central bank's teacup, <主题> as described by the weather's retirement plan is perfectly still, while at the same moment it is moving at full speed.",
+    "match": true
+  }
+]

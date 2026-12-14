@@ -1,0 +1,31 @@
+{
+  "params": 182272,
+  "stage": 2,
+  "parent_hash": "012e3076e12dfca6ee671701bc8f5d906efa72074942baf2435a77916bf0f161",
+  "parent_steps": 3600,
+  "initial_hash": "38a70ad4d444ed7cf4dcefe94eb3274a856d151b5e76421985adff259d2b50ac",
+  "seed": 20261214,
+  "batch": 18,
+  "device": "CPU",
+  "layers": 2,
+  "heads": 4,
+  "width": 64,
+  "context": 44,
+  "optimizer": "Adam",
+  "numpy": "2.5.5",
+  "threads": "2",
+  "added_tokens": 167,
+  "steps": 10200,
+  "stage_steps": 6600,
+  "loss": 1.0174053471966291,
+  "seconds": 129.28497679991415,
+  "weight_hash": "7f1b234a89cd90f06cb35df1bd84a8b2f8fa548f14dfff856a8a92ba06917a7b",
+  "sampled_tokens": {
+    "zh": 1549955,
+    "en": 1549371
+  },
+  "focus_steps": 1800,
+  "round1_hash": "ac4baf2cb417e4e384fdc4d43a9bab7653d9805cd4efad90f67643cb0047730b",
+  "variation_steps": 2100,
+  "round2_hash": "ee4924b368860e962f45875551fc59cc0053c06fa0e4d8de9e31efce04766277"
+}
