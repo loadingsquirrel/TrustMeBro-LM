@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 540" width="1280" height="540" role="img" aria-labelledby="title desc">
+<title id="title">TrustMeBro [1] · Nano 182K</title>
+<desc id="desc">Intelligence is optional. Grammar is mandatory. Reference one: Trust me, bro.</desc>
+<rect width="1280" height="540" fill="#f8f6ef"/>
+<g fill="#191917" font-family="Georgia, 'Times New Roman', serif">
+<g font-family="'Courier New',monospace" font-size="20" font-weight="bold" letter-spacing="2">
+<text x="60" y="62">THE JOURNAL OF UNSUPPORTED CLAIMS</text>
+<text x="1218" y="62" text-anchor="end" fill="#c93724">NANO / 182K</text>
+</g>
+<path d="M60 86H1220M60 426H1220" stroke="#191917" stroke-width="3"/>
+<path d="M60 93H1220" stroke="#191917"/>
+<text x="53" y="291" font-size="191" font-weight="bold" letter-spacing="-10" textLength="1031" lengthAdjust="spacingAndGlyphs">TrustMeBro</text>
+<g color="#c93724" transform="translate(1086 128) scale(1.24)"><path fill="currentColor" d="M14 14h19v5H23v62h10v5H14zm72 0H67v5h10v62H67v5h19zM32 39l21-12h5v34q0 6 10 6v5H32v-5q12 0 12-6V38l-10 5z"/></g>
+<text x="62" y="370" font-size="43" font-style="italic">Intelligence is optional. Grammar is mandatory.</text>
+<g color="#c93724" transform="translate(54 451) scale(.52)"><path fill="currentColor" d="M14 14h19v5H23v62h10v5H14zm72 0H67v5h10v62H67v5h19zM32 39l21-12h5v34q0 6 10 6v5H32v-5q12 0 12-6V38l-10 5z"/></g>
+<text x="116" y="491" font-size="34" font-weight="bold">Trust me, bro.</text>
+<text x="1220" y="488" text-anchor="end" font-family="'Courier New',monospace" font-size="19" letter-spacing="2">BILINGUAL TRANSFORMER   /   ZH + EN</text>
+</g></svg>
